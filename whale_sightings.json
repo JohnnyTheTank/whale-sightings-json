@@ -190,6 +190,20 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
+    "id": "2026-12-12-eyjafjordur-humpback-06",
+    "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
+    "species": "Humpback",
+    "info": "Parsed from akureyri_blog on 2026-12-12.",
+    "date": "2026-12-12",
+    "latitude": 65.75,
+    "longitude": -18.15,
+    "area": "Eyjafjordur (offshore), Akureyri, Iceland",
+    "source": "https://www.whalewatchingakureyri.is/new-blog/",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
     "id": "2026-12-11-discovery-passage-st-orca-01",
     "name": "Orca sighting (Discovery Passage, Strathcona, BC, CA)",
     "species": "Orca",
@@ -2054,6 +2068,22 @@
     "notable": true
   },
   {
+    "id": "2026-11-24-canary-islands-fin-01",
+    "name": "Fin Whale sighting (Canary Islands (offshore), Spain)",
+    "species": "Fin Whale",
+    "info": "iNaturalist observation by carolina_narciso_pinto.",
+    "date": "2026-11-24",
+    "latitude": 28.1179380666,
+    "longitude": -16.9947879131,
+    "area": "Canary Islands (offshore), Spain",
+    "source": "https://www.inaturalist.org/observations/416891083",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-24T16:10:47Z",
+    "notable": true
+  },
+  {
     "id": "2026-11-24-eyjafjordur-humpback-03",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
@@ -2610,20 +2640,6 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) Nick Leggatt, some rights reserved (CC BY-NC)",
     "notable": true
-  },
-  {
-    "id": "2026-11-22-eyjafjordur-humpback-06",
-    "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
-    "species": "Humpback",
-    "info": "Parsed from akureyri_blog on 2026-11-22.",
-    "date": "2026-11-22",
-    "latitude": 65.75,
-    "longitude": -18.15,
-    "area": "Eyjafjordur (offshore), Akureyri, Iceland",
-    "source": "https://www.whalewatchingakureyri.is/new-blog/",
-    "behaviors": [
-      "reported"
-    ]
   },
   {
     "id": "2026-11-21-23574-cabo-pulmo-b-c-humpback-01",
@@ -3192,6 +3208,26 @@
     "notable": true
   },
   {
+    "id": "2026-11-13-bay-of-plenty-region-humpback-01",
+    "name": "Humpback sighting (Bay of Plenty Region, New Zealand)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by marine_life_kayaker.",
+    "date": "2026-11-13",
+    "latitude": -37.3398455261,
+    "longitude": 176.225490319,
+    "area": "Bay of Plenty Region, New Zealand",
+    "source": "https://www.inaturalist.org/observations/415030150",
+    "behaviors": [
+      "reported",
+      "feeding"
+    ],
+    "observedAt": "2026-11-13T23:59:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/764145557/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Nathan Pettigrew, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
     "id": "2026-11-13-washington-us-orca-02",
     "name": "Orca sighting (Washington, US)",
     "species": "Orca",
@@ -3226,7 +3262,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-westfjords-iceland-humpback-01",
+    "id": "2026-11-13-westfjords-iceland-humpback-02",
     "name": "Humpback sighting (Westfjords, Iceland)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in North Atlantic Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3240,7 +3276,7 @@
     ]
   },
   {
-    "id": "2026-11-13-capital-region-icela-humpback-02",
+    "id": "2026-11-13-capital-region-icela-humpback-03",
     "name": "Humpback sighting (Capital Region, Iceland)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in North Atlantic Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3254,7 +3290,7 @@
     ]
   },
   {
-    "id": "2026-11-13-finnmark-norway-humpback-03",
+    "id": "2026-11-13-finnmark-norway-humpback-04",
     "name": "Humpback sighting (Finnmark, Norway)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in North Atlantic Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3269,7 +3305,7 @@
     ]
   },
   {
-    "id": "2026-11-13-finnmark-norway-humpback-04",
+    "id": "2026-11-13-finnmark-norway-humpback-05",
     "name": "Humpback sighting (Finnmark, Norway)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in North Atlantic Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3284,7 +3320,7 @@
     ]
   },
   {
-    "id": "2026-11-13-marlborough-new-zeal-humpback-05",
+    "id": "2026-11-13-marlborough-new-zeal-humpback-06",
     "name": "Humpback sighting (Marlborough, New Zealand)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in South Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3359,7 +3395,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-california-united-st-humpback-06",
+    "id": "2026-11-13-california-united-st-humpback-07",
     "name": "Humpback sighting (California, United States)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3374,7 +3410,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-california-united-st-humpback-07",
+    "id": "2026-11-13-california-united-st-humpback-08",
     "name": "Humpback sighting (California, United States)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3389,7 +3425,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-hawaii-united-states-humpback-08",
+    "id": "2026-11-13-hawaii-united-states-humpback-09",
     "name": "Humpback sighting (Hawaii, United States)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3405,7 +3441,7 @@
     "seasonalStatus": "Hawaii breeding season"
   },
   {
-    "id": "2026-11-13-california-united-st-humpback-09",
+    "id": "2026-11-13-california-united-st-humpback-10",
     "name": "Humpback sighting (California, United States)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3465,7 +3501,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-antarctica-humpback-10",
+    "id": "2026-11-13-antarctica-humpback-11",
     "name": "Humpback sighting (Antarctica)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in Southern Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3480,7 +3516,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-antarctica-humpback-11",
+    "id": "2026-11-13-antarctica-humpback-12",
     "name": "Humpback sighting (Antarctica)",
     "species": "Humpback",
     "info": "OBIS record from Happywhale - Humpback whale in Southern Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -4695,6 +4731,22 @@
     "behaviors": [
       "reported"
     ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-12-canary-islands-fin-13",
+    "name": "Fin Whale sighting (Canary Islands (offshore), Spain)",
+    "species": "Fin Whale",
+    "info": "iNaturalist observation by carolina_narciso_pinto.",
+    "date": "2026-11-12",
+    "latitude": 28.0390651857,
+    "longitude": -16.8903681313,
+    "area": "Canary Islands (offshore), Spain",
+    "source": "https://www.inaturalist.org/observations/414373652",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-12T10:15:42Z",
     "notable": true
   }
 ]

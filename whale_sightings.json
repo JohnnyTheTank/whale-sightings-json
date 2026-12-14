@@ -190,6 +190,44 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
+    "id": "2026-12-13-saanich-bc-ca-gray-01",
+    "name": "Gray Whale sighting (Saanich, BC, CA)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by mattbakken.",
+    "date": "2026-12-13",
+    "latitude": 48.4932331491,
+    "longitude": -123.2891837409,
+    "area": "Saanich, BC, CA",
+    "source": "https://www.inaturalist.org/observations/420103895",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-14T00:00:46Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774347865/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mattbakken, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-13-caleta-vald-s-chubut-orca-06",
+    "name": "Orca sighting (Caleta Valdés, Chubut, AR)",
+    "species": "Orca",
+    "info": "iNaturalist observation by myriammadani.",
+    "date": "2026-12-13",
+    "latitude": -42.272399884,
+    "longitude": -63.6115400852,
+    "area": "Caleta Valdés, Chubut, AR",
+    "source": "https://www.inaturalist.org/observations/420096150",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-13T19:51:30Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774332952/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) myriam, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "Patagonian orca"
+  },
+  {
     "id": "2026-12-13-eyjafjordur-humpback-06",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
@@ -256,7 +294,26 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-11-freeland-wa-us-gray-01",
+    "id": "2026-12-11-santa-cruz-ca-us-gray-01",
+    "name": "Gray Whale sighting (Santa Cruz, CA, US)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by fexcad.",
+    "date": "2026-12-11",
+    "latitude": 36.9487197735,
+    "longitude": -122.0267480459,
+    "area": "Santa Cruz, CA, US",
+    "source": "https://www.inaturalist.org/observations/419759646",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-11T21:52:39Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/773642481/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) fexcad, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-11-freeland-wa-us-gray-02",
     "name": "Gray Whale sighting (Freeland, WA, US)",
     "species": "Gray Whale",
     "info": "iNaturalist observation by shaunacausey.",
@@ -273,6 +330,22 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) Shauna Causey, some rights reserved (CC BY-NC)",
     "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-10-ca-us-humpback-01",
+    "name": "Humpback sighting (CA, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by claire-nielsen.",
+    "date": "2026-12-10",
+    "latitude": 32.7054633333,
+    "longitude": -117.2776866667,
+    "area": "CA, US",
+    "source": "https://www.inaturalist.org/observations/419638897",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-10T22:26:19Z",
+    "notable": true
   },
   {
     "id": "2026-12-09-mexico-humpback-01",
@@ -345,6 +418,25 @@
     ]
   },
   {
+    "id": "2026-12-08-palos-verdes-estates-gray-01",
+    "name": "Gray Whale sighting (Palos Verdes Estates, CA, US)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by jpwilliams.",
+    "date": "2026-12-08",
+    "latitude": 33.7659910426,
+    "longitude": -118.4308491987,
+    "area": "Palos Verdes Estates, CA, US",
+    "source": "https://www.inaturalist.org/observations/419428421",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-09T02:10:43Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772966301/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Jonathan Williams, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "California migration corridor"
+  },
+  {
     "id": "2026-12-08-metro-vancouver-bc-c-orca-01",
     "name": "Orca sighting (Metro Vancouver, BC, Canada)",
     "species": "Orca",
@@ -400,19 +492,22 @@
     "notable": true
   },
   {
-    "id": "2026-12-08-mexico-pacific-gulf-sperm-01",
-    "name": "Sperm whale sighting (Mexico Pacific & Gulf (offshore))",
-    "species": "Sperm whale",
-    "info": "iNaturalist observation by ricky1212.",
+    "id": "2026-12-08-ca-us-humpback-02",
+    "name": "Humpback sighting (CA, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by envalencia.",
     "date": "2026-12-08",
-    "latitude": 17.5565473934,
-    "longitude": -87.6636284698,
-    "area": "Mexico Pacific & Gulf (offshore)",
-    "source": "https://www.inaturalist.org/observations/419926590",
+    "latitude": 36.5933550251,
+    "longitude": -121.9812788948,
+    "area": "CA, US",
+    "source": "https://www.inaturalist.org/observations/419331780",
     "behaviors": [
       "reported"
     ],
-    "observedAt": "2026-12-08T17:47:59Z",
+    "observedAt": "2026-12-08T18:37:24Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772766896/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) envalencia, some rights reserved (CC BY-NC)",
     "notable": true
   },
   {
@@ -434,6 +529,22 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) jade_f, some rights reserved (CC BY-NC)",
     "seasonalStatus": "Bremer Canyon, Australia"
+  },
+  {
+    "id": "2026-12-07-san-diego-ca-usa-humpback-01",
+    "name": "Humpback sighting (San Diego, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by pea.",
+    "date": "2026-12-07",
+    "latitude": 32.6675431556,
+    "longitude": -117.2529533561,
+    "area": "San Diego, CA, USA",
+    "source": "https://www.inaturalist.org/observations/419222359",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-07T23:00:00Z",
+    "notable": true
   },
   {
     "id": "2026-12-07-washington-us-orca-02",
@@ -472,7 +583,7 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-07-thames-coromandel-di-humpback-01",
+    "id": "2026-12-07-thames-coromandel-di-humpback-02",
     "name": "Humpback sighting (Thames-Coromandel District, Waikato Region, New Zealand)",
     "species": "Humpback",
     "info": "iNaturalist observation by shaun-lee.",
@@ -491,7 +602,23 @@
     "notable": true
   },
   {
-    "id": "2026-12-06-la-paz-baja-californ-humpback-01",
+    "id": "2026-12-06-ca-us-humpback-01",
+    "name": "Humpback sighting (CA, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by drlark.",
+    "date": "2026-12-06",
+    "latitude": 36.8464157931,
+    "longitude": -121.9861245509,
+    "area": "CA, US",
+    "source": "https://www.inaturalist.org/observations/418989079",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-06T23:34:41Z",
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-la-paz-baja-californ-humpback-02",
     "name": "Humpback sighting (La Paz, Baja California Sur, México)",
     "species": "Humpback",
     "info": "iNaturalist observation by edgarbecerril.",
@@ -510,7 +637,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-06-la-paz-baja-californ-humpback-02",
+    "id": "2026-12-06-la-paz-baja-californ-humpback-03",
     "name": "Humpback sighting (La Paz, Baja California Sur, México)",
     "species": "Humpback",
     "info": "iNaturalist observation by edgarbecerril.",
@@ -526,6 +653,138 @@
     "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772368354/medium.jpg",
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) Edgar Eduardo Becerril-García, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-hermosa-beach-ca-us-humpback-04",
+    "name": "Humpback sighting (Hermosa Beach, CA, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by sophia27626.",
+    "date": "2026-12-06",
+    "latitude": 33.8612459929,
+    "longitude": -118.4065776778,
+    "area": "Hermosa Beach, CA, US",
+    "source": "https://www.inaturalist.org/observations/419014705",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-06T22:30:11Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772106788/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Sophia Lynn, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-california-us-humpback-05",
+    "name": "Humpback sighting (California, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by mam211.",
+    "date": "2026-12-06",
+    "latitude": 36.7181560144,
+    "longitude": -121.8220272156,
+    "area": "California, US",
+    "source": "https://www.inaturalist.org/observations/419985301",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-06T08:16:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774102453/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mam211, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-monterey-county-ca-u-humpback-01",
+    "name": "Humpback sighting (Monterey County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by gottscho.",
+    "date": "2026-12-05",
+    "latitude": 36.8140683333,
+    "longitude": -121.927195,
+    "area": "Monterey County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/419762257",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-05T20:55:00Z",
+    "notable": true,
+    "headingDegrees": 157.7,
+    "headingCardinal": "SSE",
+    "movedKm": 6.0,
+    "speedKmh": 10.5,
+    "headingFromId": "2026-12-05-santa-cruz-county-ca-humpback-02"
+  },
+  {
+    "id": "2026-12-05-santa-cruz-county-ca-humpback-02",
+    "name": "Humpback sighting (Santa Cruz County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by jmaughn.",
+    "date": "2026-12-05",
+    "latitude": 36.8637760917,
+    "longitude": -121.9526639914,
+    "area": "Santa Cruz County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/418864819",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-05T20:21:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/771801133/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) James Maughn, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-santa-cruz-county-ca-humpback-03",
+    "name": "Humpback sighting (Santa Cruz County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by jmaughn.",
+    "date": "2026-12-05",
+    "latitude": 36.8637760917,
+    "longitude": -121.9526639914,
+    "area": "Santa Cruz County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/418864816",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-05T20:04:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/771801136/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) James Maughn, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-monterey-county-ca-u-humpback-04",
+    "name": "Humpback sighting (Monterey County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by gottscho.",
+    "date": "2026-12-05",
+    "latitude": 36.7983833333,
+    "longitude": -121.9286216667,
+    "area": "Monterey County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/419762256",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-05T20:02:00Z",
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-village-of-la-jolla--humpback-05",
+    "name": "Humpback sighting (Village of La Jolla, San Diego, CA 92037, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by anewmark.",
+    "date": "2026-12-05",
+    "latitude": 32.8509616667,
+    "longitude": -117.273425,
+    "area": "Village of La Jolla, San Diego, CA 92037, USA",
+    "source": "https://www.inaturalist.org/observations/418782556",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-05T15:48:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/771632918/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Andrew Newmark, some rights reserved (CC BY-NC)",
     "notable": true
   },
   {
@@ -665,23 +924,7 @@
     "seasonalStatus": "California migration corridor"
   },
   {
-    "id": "2026-12-04-dare-county-nc-usa-humpback-02",
-    "name": "Humpback sighting (Dare County, NC, USA)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by garryaceae.",
-    "date": "2026-12-04",
-    "latitude": 35.931433176300004,
-    "longitude": -75.5917156488,
-    "area": "Dare County, NC, USA",
-    "source": "https://www.inaturalist.org/observations/419194019",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-04T15:49:23Z",
-    "notable": true
-  },
-  {
-    "id": "2026-12-04-simon-s-town-cape-to-humpback-03",
+    "id": "2026-12-04-simon-s-town-cape-to-humpback-02",
     "name": "Humpback sighting (Simon's Town, Cape Town, 7975, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by slowphiebland.",
@@ -796,7 +1039,25 @@
     "photoAttribution": "(c) ginnyh06, some rights reserved (CC BY-NC)"
   },
   {
-    "id": "2026-12-03-mexico-humpback-06",
+    "id": "2026-12-03-gulf-of-maine-humpback-06",
+    "name": "Humpback sighting (Gulf of Maine (iNaturalist — Catalog))",
+    "species": "Humpback",
+    "info": "iNaturalist observation by ginnyh06.",
+    "date": "2026-12-03",
+    "latitude": 42.41036442,
+    "longitude": -70.1524073171,
+    "area": "Gulf of Maine (iNaturalist — Catalog)",
+    "source": "https://www.inaturalist.org/observations/418795993",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-03T14:58:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/771659794/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) ginnyh06, some rights reserved (CC BY-NC)"
+  },
+  {
+    "id": "2026-12-03-mexico-humpback-07",
     "name": "Humpback sighting (Mexico)",
     "species": "Humpback",
     "info": "iNaturalist observation by marinalarsoon.",
@@ -834,7 +1095,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-03-canterbury-nz-humpback-07",
+    "id": "2026-12-03-canterbury-nz-humpback-08",
     "name": "Humpback sighting (Canterbury, NZ)",
     "species": "Humpback",
     "info": "iNaturalist observation by pauline47460.",
@@ -852,10 +1113,10 @@
     "headingCardinal": "WSW",
     "movedKm": 7.8,
     "speedKmh": 9.1,
-    "headingFromId": "2026-12-03-canterbury-region-ne-humpback-08"
+    "headingFromId": "2026-12-03-canterbury-region-ne-humpback-09"
   },
   {
-    "id": "2026-12-03-canterbury-region-ne-humpback-08",
+    "id": "2026-12-03-canterbury-region-ne-humpback-09",
     "name": "Humpback sighting (Canterbury Region, New Zealand)",
     "species": "Humpback",
     "info": "iNaturalist observation by bradellison.",
@@ -982,7 +1243,45 @@
     "notable": true
   },
   {
-    "id": "2026-11-30-bicheno-au-humpback-01",
+    "id": "2026-11-30-pacific-grove-ca-939-humpback-01",
+    "name": "Humpback sighting (Pacific Grove, CA 93950, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by egines5.",
+    "date": "2026-11-30",
+    "latitude": 36.6388166667,
+    "longitude": -121.901535,
+    "area": "Pacific Grove, CA 93950, USA",
+    "source": "https://www.inaturalist.org/observations/417985043",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-01T05:27:20Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/770031897/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) egines5, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-11-30-pacific-grove-ca-939-humpback-02",
+    "name": "Humpback sighting (Pacific Grove, CA 93950, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by egines5.",
+    "date": "2026-11-30",
+    "latitude": 36.6387966667,
+    "longitude": -121.9015733333,
+    "area": "Pacific Grove, CA 93950, USA",
+    "source": "https://www.inaturalist.org/observations/417985543",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-01T05:26:37Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/770032051/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) egines5, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-11-30-bicheno-au-humpback-03",
     "name": "Humpback sighting (Bicheno, AU)",
     "species": "Humpback",
     "info": "iNaturalist observation by vcp11.",
@@ -1039,7 +1338,26 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-11-30-skjerv-y-municipalit-humpback-02",
+    "id": "2026-11-30-pacific-ocean-huatul-humpback-04",
+    "name": "Humpback sighting (Pacific Ocean, Huatulco Oaxaca Mexico)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by jaspersail.",
+    "date": "2026-11-30",
+    "latitude": 15.6893190596,
+    "longitude": -96.1568068355,
+    "area": "Pacific Ocean, Huatulco Oaxaca Mexico",
+    "source": "https://www.inaturalist.org/observations/420054888",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-30T18:16:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774243008/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) John Christensen, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-11-30-skjerv-y-municipalit-humpback-05",
     "name": "Humpback sighting (Skjervøy municipality, Norway)",
     "species": "Humpback",
     "info": "iNaturalist observation by clickid.",
@@ -1057,7 +1375,7 @@
     "photoAttribution": "(c) clickid, some rights reserved (CC BY-NC)"
   },
   {
-    "id": "2026-11-30-north-pacific-ocean--humpback-03",
+    "id": "2026-11-30-north-pacific-ocean--humpback-06",
     "name": "Humpback sighting (North Pacific Ocean, MX)",
     "species": "Humpback",
     "info": "iNaturalist observation by dylanrinda.",
@@ -1073,7 +1391,7 @@
     "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
-    "id": "2026-11-30-mexico-humpback-04",
+    "id": "2026-11-30-mexico-humpback-07",
     "name": "Humpback sighting (Mexico)",
     "species": "Humpback",
     "info": "iNaturalist observation by marinalarsoon.",
@@ -1092,7 +1410,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-30-eyjafjordur-humpback-05",
+    "id": "2026-11-30-eyjafjordur-humpback-08",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-11-30.",
@@ -1106,7 +1424,69 @@
     ]
   },
   {
-    "id": "2026-11-29-west-coast-district--humpback-01",
+    "id": "2026-11-29-san-diego-county-ca--humpback-01",
+    "name": "Humpback sighting (San Diego County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by jessmullins.",
+    "date": "2026-11-29",
+    "latitude": 32.7245338,
+    "longitude": -117.30707028,
+    "area": "San Diego County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/417819108",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-29T21:45:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/769695114/medium.jpg",
+    "photoLicense": "cc-by",
+    "photoAttribution": "(c) Jess Mullins, some rights reserved (CC BY)",
+    "notable": true,
+    "headingDegrees": 162.0,
+    "headingCardinal": "SSE",
+    "movedKm": 1.3,
+    "speedKmh": 5.4,
+    "headingFromId": "2026-11-29-san-diego-county-ca--humpback-02"
+  },
+  {
+    "id": "2026-11-29-san-diego-county-ca--humpback-02",
+    "name": "Humpback sighting (San Diego County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by jessmullins.",
+    "date": "2026-11-29",
+    "latitude": 32.7359922,
+    "longitude": -117.31148688,
+    "area": "San Diego County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/417819103",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-29T21:30:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/769694972/medium.jpg",
+    "photoLicense": "cc-by",
+    "photoAttribution": "(c) Jess Mullins, some rights reserved (CC BY)",
+    "notable": true
+  },
+  {
+    "id": "2026-11-29-v4xv-wc-tourist-corr-humpback-03",
+    "name": "Humpback sighting (V4XV+WC, Tourist Corridor, Cabo Bello, 23455 Cabo San Lucas, BCS, México)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by angel-saurio42.",
+    "date": "2026-11-29",
+    "latitude": 22.879472500000002,
+    "longitude": -109.8557329,
+    "area": "V4XV+WC, Tourist Corridor, Cabo Bello, 23455 Cabo San Lucas, BCS, México",
+    "source": "https://www.inaturalist.org/observations/420119578",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-29T19:17:08Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774379346/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Angel mejía, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "Mexican Pacific breeding season"
+  },
+  {
+    "id": "2026-11-29-west-coast-district--humpback-04",
     "name": "Humpback sighting (West Coast District Municipality, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by momentsinjensworld.",
@@ -1125,7 +1505,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-29-eyjafjordur-humpback-02",
+    "id": "2026-11-29-eyjafjordur-humpback-05",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-11-29.",
@@ -1500,24 +1880,6 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-11-27-cabo-san-lucas-b-c-s-gray-01",
-    "name": "Gray Whale sighting (Cabo San Lucas, B.C.S., México)",
-    "species": "Gray Whale",
-    "info": "iNaturalist observation by silvanamorales.",
-    "date": "2026-11-27",
-    "latitude": 22.8648129,
-    "longitude": -109.8852149,
-    "area": "Cabo San Lucas, B.C.S., México",
-    "source": "https://www.inaturalist.org/observations/417364924",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-27T16:17:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/768796754/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) silvanamorales, some rights reserved (CC BY-NC)"
-  },
-  {
     "id": "2026-11-27-alta-no-fi-no-humpback-01",
     "name": "Humpback sighting (Alta, NO-FI, NO)",
     "species": "Humpback",
@@ -1572,6 +1934,26 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) andydyson, some rights reserved (CC BY-NC)",
     "notable": true
+  },
+  {
+    "id": "2026-11-26-redondo-beach-ca-usa-gray-01",
+    "name": "Gray Whale sighting (Redondo Beach, CA, USA)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by dylancreatures.",
+    "date": "2026-11-26",
+    "latitude": 33.8375030146,
+    "longitude": -118.41112157399999,
+    "area": "Redondo Beach, CA, USA",
+    "source": "https://www.inaturalist.org/observations/417104296",
+    "behaviors": [
+      "reported",
+      "traveling"
+    ],
+    "observedAt": "2026-11-26T18:15:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/768272477/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Dylan Jacques-Fero, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "California migration corridor"
   },
   {
     "id": "2026-11-26-iceland-humpback-02",
@@ -1795,22 +2177,6 @@
     "notable": true
   },
   {
-    "id": "2026-11-24-canary-islands-fin-01",
-    "name": "Fin Whale sighting (Canary Islands (offshore), Spain)",
-    "species": "Fin Whale",
-    "info": "iNaturalist observation by carolina_narciso_pinto.",
-    "date": "2026-11-24",
-    "latitude": 28.1179380666,
-    "longitude": -16.9947879131,
-    "area": "Canary Islands (offshore), Spain",
-    "source": "https://www.inaturalist.org/observations/416891083",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-24T16:10:47Z",
-    "notable": true
-  },
-  {
     "id": "2026-11-24-eyjafjordur-humpback-03",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
@@ -1941,6 +2307,22 @@
     "notable": true
   },
   {
+    "id": "2026-11-22-la-jolla-cove-ca-us-gray-01",
+    "name": "Gray Whale sighting (La Jolla Cove, CA, US)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by kdolivauwedu.",
+    "date": "2026-11-22",
+    "latitude": 32.8506118027,
+    "longitude": -117.2693835915,
+    "area": "La Jolla Cove, CA, US",
+    "source": "https://www.inaturalist.org/observations/416470174",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-23T02:55:58Z",
+    "seasonalStatus": "California migration corridor"
+  },
+  {
     "id": "2026-11-22-hawaii-us-humpback-01",
     "name": "Humpback sighting (Hawaii, US)",
     "species": "Humpback",
@@ -1975,6 +2357,22 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) Curtis Tripp, some rights reserved (CC BY-NC)",
     "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-11-22-san-francisco-county-great-white-shark-01",
+    "name": "Great White Shark sighting (San Francisco County, San Francisco, CA, USA)",
+    "species": "Great White Shark",
+    "info": "iNaturalist observation by mapierson.",
+    "date": "2026-11-22",
+    "latitude": 37.6945099538,
+    "longitude": -123.0086464807,
+    "area": "San Francisco County, San Francisco, CA, USA",
+    "source": "https://www.inaturalist.org/observations/416599598",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-22T19:55:34Z",
+    "notable": true
   },
   {
     "id": "2026-11-22-87jf6qv7-5j-humpback-02",
@@ -2242,7 +2640,7 @@
     "seasonalStatus": "Patagonian orca"
   },
   {
-    "id": "2026-11-22-seattle-wa-usa-gray-01",
+    "id": "2026-11-22-seattle-wa-usa-gray-02",
     "name": "Gray Whale sighting (Seattle, WA, USA)",
     "species": "Gray Whale",
     "info": "iNaturalist observation by jmoulton44.",
@@ -2527,44 +2925,6 @@
     "notable": true
   },
   {
-    "id": "2026-11-20-condorcanqui-per-humpback-01",
-    "name": "Humpback sighting (Condorcanqui, Perú)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by zeustufino.",
-    "date": "2026-11-20",
-    "latitude": 0.8858302915,
-    "longitude": -79.8698287367,
-    "area": "Condorcanqui, Perú",
-    "source": "https://www.inaturalist.org/observations/416027225",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-21T02:53:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/766116450/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) zeustufino, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Colombia Pacific breeding season"
-  },
-  {
-    "id": "2026-11-20-atacames-esmeraldas--humpback-02",
-    "name": "Humpback sighting (Atacames, Esmeraldas, EC)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by johnpalomino.",
-    "date": "2026-11-20",
-    "latitude": 0.8846348185,
-    "longitude": -79.8522478325,
-    "area": "Atacames, Esmeraldas, EC",
-    "source": "https://www.inaturalist.org/observations/415956762",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-20T19:49:20Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/765980082/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) johnpalomino, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Colombia Pacific breeding season"
-  },
-  {
     "id": "2026-11-20-alta-no-fi-no-orca-02",
     "name": "Orca sighting (Alta, NO-FI, NO)",
     "species": "Orca",
@@ -2579,49 +2939,6 @@
     ],
     "observedAt": "2026-11-20T19:36:00Z",
     "notable": true
-  },
-  {
-    "id": "2026-11-20-puerto-l-pez-ecuador-humpback-03",
-    "name": "Humpback sighting (Puerto López, Ecuador)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by bryanzambranommm2.",
-    "date": "2026-11-20",
-    "latitude": -1.5308495359,
-    "longitude": -80.8418117228,
-    "area": "Puerto López, Ecuador",
-    "source": "https://www.inaturalist.org/observations/415864993",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-20T15:05:55Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/765812329/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) Bryan Zambrano, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Colombia Pacific breeding season"
-  },
-  {
-    "id": "2026-11-20-atacames-ec-es-ec-humpback-04",
-    "name": "Humpback sighting (Atacames, EC-ES, EC)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by meylin23.",
-    "date": "2026-11-20",
-    "latitude": 0.8978042037,
-    "longitude": -79.8725464491,
-    "area": "Atacames, EC-ES, EC",
-    "source": "https://www.inaturalist.org/observations/415826175",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-20T11:56:00Z",
-    "photoURL": "https://www.inaturalist.org/assets/copyright-infringement-square.png",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) meylin23, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Colombia Pacific breeding season",
-    "headingDegrees": 16.1,
-    "headingCardinal": "NNE",
-    "movedKm": 2.5,
-    "speedKmh": 0.5,
-    "headingFromId": "2026-11-20-cant-n-de-atacames-e-humpback-05"
   },
   {
     "id": "2026-11-20-western-cape-za-great-white-shark-01",
@@ -2643,45 +2960,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-20-cant-n-de-atacames-e-humpback-05",
-    "name": "Humpback sighting (Cantón de Atacames, Ecuador)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by petter13_13.",
-    "date": "2026-11-20",
-    "latitude": 0.8764274815,
-    "longitude": -79.8787323648,
-    "area": "Cantón de Atacames, Ecuador",
-    "source": "https://www.inaturalist.org/observations/415802452",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-20T07:06:00Z",
-    "photoURL": "https://www.inaturalist.org/assets/copyright-infringement-square.png",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) petter13_13, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Colombia Pacific breeding season"
-  },
-  {
-    "id": "2026-11-19-mompiche-ecuador-humpback-01",
-    "name": "Humpback sighting (Mompiche, Ecuador)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by josthinleonelvelasquezquintero.",
-    "date": "2026-11-19",
-    "latitude": 0.5350308,
-    "longitude": -80.0513538,
-    "area": "Mompiche, Ecuador",
-    "source": "https://www.inaturalist.org/observations/415754649",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-20T01:40:00Z",
-    "photoURL": "https://www.inaturalist.org/assets/copyright-infringement-square.png",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) josthinleonelvelasquezquintero, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Colombia Pacific breeding season"
-  },
-  {
-    "id": "2026-11-19-alta-no-fi-no-humpback-02",
+    "id": "2026-11-19-alta-no-fi-no-humpback-01",
     "name": "Humpback sighting (Alta, NO-FI, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by lorenzoco.",
@@ -3778,82 +4057,6 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-california-united-st-fin-01",
-    "name": "Fin Whale sighting (California, United States)",
-    "species": "Fin Whale",
-    "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
-    "date": "2026-11-13",
-    "latitude": 33.532406,
-    "longitude": -117.906647,
-    "area": "California, United States",
-    "source": "https://obis.org/occurrence/719632",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-11-13-california-united-st-fin-02",
-    "name": "Fin Whale sighting (California, United States)",
-    "species": "Fin Whale",
-    "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
-    "date": "2026-11-13",
-    "latitude": 33.548414,
-    "longitude": -117.980804,
-    "area": "California, United States",
-    "source": "https://obis.org/occurrence/719633",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-11-13-hawaii-united-states-fin-03",
-    "name": "Fin Whale sighting (Hawaii, United States)",
-    "species": "Fin Whale",
-    "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
-    "date": "2026-11-13",
-    "latitude": 21.453092,
-    "longitude": -158.226428,
-    "area": "Hawaii, United States",
-    "source": "https://obis.org/occurrence/719635",
-    "behaviors": [
-      "reported",
-      "traveling"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-11-13-california-united-st-fin-04",
-    "name": "Fin Whale sighting (California, United States)",
-    "species": "Fin Whale",
-    "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
-    "date": "2026-11-13",
-    "latitude": 33.55121,
-    "longitude": -117.959518,
-    "area": "California, United States",
-    "source": "https://obis.org/occurrence/719634",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-11-13-california-united-st-fin-05",
-    "name": "Fin Whale sighting (California, United States)",
-    "species": "Fin Whale",
-    "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
-    "date": "2026-11-13",
-    "latitude": 33.504928,
-    "longitude": -117.91626,
-    "area": "California, United States",
-    "source": "https://obis.org/occurrence/719631",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
     "id": "2026-11-13-antarctica-humpback-11",
     "name": "Humpback sighting (Antarctica)",
     "species": "Humpback",
@@ -3974,7 +4177,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-marlborough-new-zeal-fin-06",
+    "id": "2026-11-13-marlborough-new-zeal-fin-01",
     "name": "Fin Whale sighting (Marlborough, New Zealand)",
     "species": "Fin Whale",
     "info": "OBIS record from Happywhale - Humpback whale in South Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -3989,7 +4192,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-antarctica-fin-07",
+    "id": "2026-11-13-antarctica-fin-02",
     "name": "Fin Whale sighting (Antarctica)",
     "species": "Fin Whale",
     "info": "OBIS record from Happywhale - Humpback whale in Southern Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -4004,7 +4207,37 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-westfjords-iceland-fin-08",
+    "id": "2026-11-13-california-united-st-fin-03",
+    "name": "Fin Whale sighting (California, United States)",
+    "species": "Fin Whale",
+    "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
+    "date": "2026-11-13",
+    "latitude": 33.532406,
+    "longitude": -117.906647,
+    "area": "California, United States",
+    "source": "https://obis.org/occurrence/719632",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-13-california-united-st-fin-04",
+    "name": "Fin Whale sighting (California, United States)",
+    "species": "Fin Whale",
+    "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
+    "date": "2026-11-13",
+    "latitude": 33.548414,
+    "longitude": -117.980804,
+    "area": "California, United States",
+    "source": "https://obis.org/occurrence/719633",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-13-westfjords-iceland-fin-05",
     "name": "Fin Whale sighting (Westfjords, Iceland)",
     "species": "Fin Whale",
     "info": "OBIS record from Happywhale - Humpback whale in North Atlantic Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -4019,7 +4252,23 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-antarctica-fin-09",
+    "id": "2026-11-13-hawaii-united-states-fin-06",
+    "name": "Fin Whale sighting (Hawaii, United States)",
+    "species": "Fin Whale",
+    "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
+    "date": "2026-11-13",
+    "latitude": 21.453092,
+    "longitude": -158.226428,
+    "area": "Hawaii, United States",
+    "source": "https://obis.org/occurrence/719635",
+    "behaviors": [
+      "reported",
+      "traveling"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-13-antarctica-fin-07",
     "name": "Fin Whale sighting (Antarctica)",
     "species": "Fin Whale",
     "info": "OBIS record from Happywhale - Humpback whale in Southern Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -4034,7 +4283,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-capital-region-icela-fin-10",
+    "id": "2026-11-13-capital-region-icela-fin-08",
     "name": "Fin Whale sighting (Capital Region, Iceland)",
     "species": "Fin Whale",
     "info": "OBIS record from Happywhale - Humpback whale in North Atlantic Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -4049,7 +4298,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-finnmark-norway-fin-11",
+    "id": "2026-11-13-finnmark-norway-fin-09",
     "name": "Fin Whale sighting (Finnmark, Norway)",
     "species": "Fin Whale",
     "info": "OBIS record from Happywhale - Humpback whale in North Atlantic Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -4065,7 +4314,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-13-finnmark-norway-fin-12",
+    "id": "2026-11-13-finnmark-norway-fin-10",
     "name": "Fin Whale sighting (Finnmark, Norway)",
     "species": "Fin Whale",
     "info": "OBIS record from Happywhale - Humpback whale in North Atlantic Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
@@ -4077,6 +4326,36 @@
     "behaviors": [
       "reported",
       "feeding"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-13-california-united-st-fin-11",
+    "name": "Fin Whale sighting (California, United States)",
+    "species": "Fin Whale",
+    "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
+    "date": "2026-11-13",
+    "latitude": 33.55121,
+    "longitude": -117.959518,
+    "area": "California, United States",
+    "source": "https://obis.org/occurrence/719634",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-13-california-united-st-fin-12",
+    "name": "Fin Whale sighting (California, United States)",
+    "species": "Fin Whale",
+    "info": "OBIS record from Happywhale - Humpback whale in North Pacific Ocean (1 individuals). Observed 2026-11-13. Source: Happywhale.com.",
+    "date": "2026-11-13",
+    "latitude": 33.504928,
+    "longitude": -117.91626,
+    "area": "California, United States",
+    "source": "https://obis.org/occurrence/719631",
+    "behaviors": [
+      "reported"
     ],
     "notable": true
   },

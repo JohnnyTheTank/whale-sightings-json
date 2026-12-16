@@ -1,10 +1,10 @@
 [
   {
-    "id": "2026-12-15-cape-cod-bay-ma-humpback-01",
+    "id": "2026-12-16-cape-cod-bay-ma-humpback-01",
     "name": "Humpback sighting (Cape Cod Bay, MA (offshore), US)",
     "species": "Humpback",
-    "info": "Parsed from center_coastal_studies_blog on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from center_coastal_studies_blog on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": 42.01,
     "longitude": -70.2,
     "area": "Cape Cod Bay, MA (offshore), US",
@@ -15,11 +15,11 @@
     ]
   },
   {
-    "id": "2026-12-15-andenes-vester-len-n-humpback-02",
+    "id": "2026-12-16-andenes-vester-len-n-humpback-02",
     "name": "Humpback sighting (Andenes, Vesterålen, Norway (offshore))",
     "species": "Humpback",
-    "info": "Parsed from andenes_whale_safari on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from andenes_whale_safari on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": 69.33,
     "longitude": 16.150000000000002,
     "area": "Andenes, Vesterålen, Norway (offshore)",
@@ -32,11 +32,11 @@
     ]
   },
   {
-    "id": "2026-12-15-andenes-vester-len-n-orca-01",
+    "id": "2026-12-16-andenes-vester-len-n-orca-01",
     "name": "Orca sighting (Andenes, Vesterålen, Norway (offshore))",
     "species": "Orca",
-    "info": "Parsed from andenes_whale_safari on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from andenes_whale_safari on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": 69.33,
     "longitude": 16.150000000000002,
     "area": "Andenes, Vesterålen, Norway (offshore)",
@@ -50,11 +50,11 @@
     "seasonalStatus": "Norwegian herring season orcas"
   },
   {
-    "id": "2026-12-15-bremer-canyon-orca-02",
+    "id": "2026-12-16-bremer-canyon-orca-02",
     "name": "Orca sighting (Bremer Canyon (offshore), WA, Australia)",
     "species": "Orca",
-    "info": "Parsed from whale_watch_wa on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from whale_watch_wa on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": -34.7,
     "longitude": 119.9,
     "area": "Bremer Canyon (offshore), WA, Australia",
@@ -67,11 +67,11 @@
     "seasonalStatus": "Bremer Canyon, Australia"
   },
   {
-    "id": "2026-12-15-bremer-canyon-blue-01",
+    "id": "2026-12-16-bremer-canyon-blue-01",
     "name": "Blue Whale sighting (Bremer Canyon (offshore), WA, Australia)",
     "species": "Blue Whale",
-    "info": "Parsed from whale_watch_wa on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from whale_watch_wa on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": -34.7,
     "longitude": 119.9,
     "area": "Bremer Canyon (offshore), WA, Australia",
@@ -84,11 +84,11 @@
     "notable": true
   },
   {
-    "id": "2026-12-15-faxafloi-bay-humpback-03",
+    "id": "2026-12-16-faxafloi-bay-humpback-03",
     "name": "Humpback sighting (Faxafloi Bay (offshore), Reykjavik, Iceland)",
     "species": "Humpback",
-    "info": "Parsed from elding_diary on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from elding_diary on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": 64.2,
     "longitude": -22.4,
     "area": "Faxafloi Bay (offshore), Reykjavik, Iceland",
@@ -101,11 +101,11 @@
     ]
   },
   {
-    "id": "2026-12-15-faxafloi-bay-orca-03",
+    "id": "2026-12-16-faxafloi-bay-orca-03",
     "name": "Orca sighting (Faxafloi Bay (offshore), Reykjavik, Iceland)",
     "species": "Orca",
-    "info": "Parsed from elding_diary on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from elding_diary on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": 64.2,
     "longitude": -22.4,
     "area": "Faxafloi Bay (offshore), Reykjavik, Iceland",
@@ -119,11 +119,11 @@
     "notable": true
   },
   {
-    "id": "2026-12-15-bay-of-fundy-humpback-04",
+    "id": "2026-12-16-bay-of-fundy-humpback-04",
     "name": "Humpback sighting (Bay of Fundy (offshore), NS, Canada)",
     "species": "Humpback",
-    "info": "Parsed from brier_island_whale_sightings on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from brier_island_whale_sightings on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": 44.26,
     "longitude": -66.42,
     "area": "Bay of Fundy (offshore), NS, Canada",
@@ -135,11 +135,11 @@
     ]
   },
   {
-    "id": "2026-12-15-bay-of-fundy-orca-04",
+    "id": "2026-12-16-bay-of-fundy-orca-04",
     "name": "Orca sighting (Bay of Fundy (offshore), NS, Canada)",
     "species": "Orca",
-    "info": "Parsed from brier_island_whale_sightings on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from brier_island_whale_sightings on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": 44.26,
     "longitude": -66.42,
     "area": "Bay of Fundy (offshore), NS, Canada",
@@ -152,11 +152,11 @@
     "notable": true
   },
   {
-    "id": "2026-12-15-san-juan-islands-humpback-05",
+    "id": "2026-12-16-san-juan-islands-humpback-05",
     "name": "Humpback sighting (San Juan Islands (offshore), WA, USA)",
     "species": "Humpback",
-    "info": "Parsed from sanjuan_safaris_whale_report on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from sanjuan_safaris_whale_report on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": 48.55,
     "longitude": -123.17,
     "area": "San Juan Islands (offshore), WA, USA",
@@ -171,11 +171,11 @@
     "notable": true
   },
   {
-    "id": "2026-12-15-san-juan-islands-orca-05",
+    "id": "2026-12-16-san-juan-islands-orca-05",
     "name": "Orca sighting (San Juan Islands (offshore), WA, USA)",
     "species": "Orca",
-    "info": "Parsed from sanjuan_safaris_whale_report on 2026-12-15.",
-    "date": "2026-12-15",
+    "info": "Parsed from sanjuan_safaris_whale_report on 2026-12-16.",
+    "date": "2026-12-16",
     "latitude": 48.55,
     "longitude": -123.17,
     "area": "San Juan Islands (offshore), WA, USA",
@@ -190,7 +190,7 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-15-makena-hi-96753-usa-humpback-06",
+    "id": "2026-12-15-makena-hi-96753-usa-humpback-01",
     "name": "Humpback sighting (Makena, HI 96753, USA)",
     "species": "Humpback",
     "info": "iNaturalist observation by bbarker505.",
@@ -209,7 +209,7 @@
     "seasonalStatus": "Hawaii breeding season"
   },
   {
-    "id": "2026-12-15-avenida-las-tortugas-humpback-07",
+    "id": "2026-12-15-avenida-las-tortugas-humpback-02",
     "name": "Humpback sighting (Avenida Las Tortugas, Puerto Escondido, South Pacific Region, MX)",
     "species": "Humpback",
     "info": "iNaturalist observation by irving2681.",
@@ -228,7 +228,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-15-eyjafjordur-humpback-08",
+    "id": "2026-12-15-eyjafjordur-humpback-03",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-15.",
@@ -240,6 +240,25 @@
     "behaviors": [
       "reported"
     ]
+  },
+  {
+    "id": "2026-12-13-kauai-county-hi-usa-humpback-01",
+    "name": "Humpback sighting (Kauai County, HI, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by noodle_arms.",
+    "date": "2026-12-13",
+    "latitude": 21.9580833333,
+    "longitude": -159.7481805556,
+    "area": "Kauai County, HI, USA",
+    "source": "https://www.inaturalist.org/observations/420363638",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-14T00:09:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774873962/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Mara, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "Hawaii breeding season"
   },
   {
     "id": "2026-12-13-saanich-bc-ca-gray-01",
@@ -280,7 +299,7 @@
     "seasonalStatus": "Patagonian orca"
   },
   {
-    "id": "2026-12-13-eyjafjordur-humpback-01",
+    "id": "2026-12-13-eyjafjordur-humpback-02",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-13.",
@@ -1949,24 +1968,6 @@
     "notable": true
   },
   {
-    "id": "2026-11-23-b7607-provincia-de-b-humpback-01",
-    "name": "Humpback sighting (B7607, Provincia de Buenos Aires, Argentina)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by giselep.",
-    "date": "2026-11-23",
-    "latitude": -38.2917834762,
-    "longitude": -57.8232565758,
-    "area": "B7607, Provincia de Buenos Aires, Argentina",
-    "source": "https://www.inaturalist.org/observations/420273826",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-23T23:48:47Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774712251/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) Gisele, some rights reserved (CC BY-NC)"
-  },
-  {
     "id": "2026-11-23-burfjord-troms-no-orca-01",
     "name": "Orca sighting (Burfjord, Troms, NO)",
     "species": "Orca",
@@ -1986,7 +1987,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-23-mar-de-cort-s-mx-humpback-02",
+    "id": "2026-11-23-mar-de-cort-s-mx-humpback-01",
     "name": "Humpback sighting (Mar de Cortés, MX)",
     "species": "Humpback",
     "info": "iNaturalist observation by odalisramirez.",
@@ -2809,6 +2810,49 @@
     "notable": true
   },
   {
+    "id": "2026-11-17-ays-n-region-cl-orca-01",
+    "name": "Orca sighting (Aysén Region, CL)",
+    "species": "Orca",
+    "info": "iNaturalist observation by thethrillerwins.",
+    "date": "2026-11-17",
+    "latitude": -48.4044883333,
+    "longitude": -75.0957805,
+    "area": "Aysén Region, CL",
+    "source": "https://www.inaturalist.org/observations/416381830",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-17T17:46:44Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/766826664/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) thethrillerwins, some rights reserved (CC BY-NC)",
+    "notable": true,
+    "headingDegrees": 326.8,
+    "headingCardinal": "NNW",
+    "movedKm": 11.5,
+    "speedKmh": 3.8,
+    "headingFromId": "2026-11-17-ays-n-region-cl-orca-02"
+  },
+  {
+    "id": "2026-11-17-ays-n-region-cl-orca-02",
+    "name": "Orca sighting (Aysén Region, CL)",
+    "species": "Orca",
+    "info": "iNaturalist observation by hobbiton.",
+    "date": "2026-11-17",
+    "latitude": -48.490775,
+    "longitude": -75.01075833329999,
+    "area": "Aysén Region, CL",
+    "source": "https://www.inaturalist.org/observations/419885266",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-17T14:47:16Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/773897355/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) hobbiton, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
     "id": "2026-11-16-global-orca-01",
     "name": "Orca sighting (Global (GBIF))",
     "species": "Orca",
@@ -2840,49 +2884,6 @@
     "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/764288548/medium.jpg",
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) cosmicoctopus, some rights reserved (CC BY-NC)",
-    "notable": true
-  },
-  {
-    "id": "2026-11-15-south-pacific-ocean--orca-01",
-    "name": "Orca sighting (South Pacific Ocean, Gisborne, NZ)",
-    "species": "Orca",
-    "info": "iNaturalist observation by liamclaytonmedia.",
-    "date": "2026-11-15",
-    "latitude": -38.6422499913,
-    "longitude": 178.1508520521,
-    "area": "South Pacific Ocean, Gisborne, NZ",
-    "source": "https://www.inaturalist.org/observations/415174768",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-16T05:22:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/764442559/medium.jpg",
-    "photoLicense": "cc0",
-    "photoAttribution": "no rights reserved",
-    "notable": true,
-    "headingDegrees": 57.9,
-    "headingCardinal": "ENE",
-    "movedKm": 3.5,
-    "speedKmh": 9.5,
-    "headingFromId": "2026-11-15-gisborne-nz-orca-02"
-  },
-  {
-    "id": "2026-11-15-gisborne-nz-orca-02",
-    "name": "Orca sighting (Gisborne, NZ)",
-    "species": "Orca",
-    "info": "iNaturalist observation by beaumatthias.",
-    "date": "2026-11-15",
-    "latitude": -38.6588567165,
-    "longitude": 178.1170147188,
-    "area": "Gisborne, NZ",
-    "source": "https://www.inaturalist.org/observations/415124415",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-16T05:00:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/764340977/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) beaumatthias, some rights reserved (CC BY-NC)",
     "notable": true
   }
 ]
